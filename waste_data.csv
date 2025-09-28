@@ -1,0 +1,7 @@
+id,name,material,type,recycling_process,status
+1,Plastic Packaging,plastic,Packaging,Shredding/Melting,Pending
+2,Metal Frame,metal,Structural,Smelting/Reforming,Pending
+3,Textile Cloth,textile,Textile,Fiber Recovery,Pending
+4,Foam Panel,foam,Insulation,Compression/Reuse,Pending
+5,Glass Container,glass,Container,Crushing/Remelting,Pending
+
